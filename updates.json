@@ -76,6 +76,11 @@
           "version": "1.8.0",
           "update_link": "https://github.com/FuturoIt/importacao-exames-releases/releases/download/v1.8.0/importar-exames-1.8.0.xpi",
           "update_hash": "sha256:d0419349d755b934cf7b743838e08639e111ec0a73fc1c0150d13813753a6842"
+        },
+        {
+          "version": "1.9.0",
+          "update_link": "https://github.com/FuturoIt/importacao-exames-releases/releases/download/v1.9.0/importar-exames-1.9.0.xpi",
+          "update_hash": "sha256:e87906f48475b5d6d8fbf72ea5dd6580e692ee9b81ae3dc6228c6f1531fadf9b"
         }
       ]
     }
